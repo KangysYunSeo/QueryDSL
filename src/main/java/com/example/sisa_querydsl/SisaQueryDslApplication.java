@@ -9,5 +9,4 @@ public class SisaQueryDslApplication {
     public static void main(String[] args) {
         SpringApplication.run(SisaQueryDslApplication.class, args);
     }
-
 }

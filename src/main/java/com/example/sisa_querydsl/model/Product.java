@@ -1,4 +1,4 @@
-package com.example.sisa_querydsl;
+package com.example.sisa_querydsl.model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
